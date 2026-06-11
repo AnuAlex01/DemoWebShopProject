@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM
+"https://testng.org/testng-1.0.dtd">
+<suite name="DemoWebShopSuite">
+<test name="DemoWebShopTests">
+<classes>
+<class name="tests.ShoppingCartTest"/>
+<class name="tests.WishlistTest"/>
+</classes>
+</test>
+</suite>
